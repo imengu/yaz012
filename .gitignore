@@ -47,5 +47,6 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 
-# Ham (sıkıştırılmamış) ekran kaydı
+# Yalnızca bilgisayarda tutulan büyük video dosyaları
 docs/demo_raw.mp4
+docs/demo_hd.mp4

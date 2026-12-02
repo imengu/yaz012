@@ -10,7 +10,7 @@ Uygulamadaki tüm seferler, firmalar, fiyatlar ve ödeme işlemleri **örnek (mo
   <img src="docs/screenshots/04_bilet.png" width="200" alt="Bilet detayı" />
 </p>
 
-🎬 **Demo videosu:** [docs/demo.mp4](docs/demo.mp4)
+🎬 **Demo videosu (74 sn):** [docs/demo.mp4](docs/demo.mp4)
 
 ## Özellikler
 
